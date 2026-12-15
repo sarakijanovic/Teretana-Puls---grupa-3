@@ -1,4 +1,5 @@
 const lista = document.querySelector("#lista-treninga")
+const brojac = document.querySelector("#brojac")
 
 function prikaziTreninge(niz) {
     lista.innerHTML = "";
@@ -20,6 +21,9 @@ function prikaziTreninge(niz) {
           <a href="rezervacija.html" class="dugme">Rezerviši</a>
         </article>`
  });
+
+ brojac.textContent = `Prikazano ${niz.length} treninga od ${treninzi.length} treninga`;
+
 }
 
 prikaziTreninge(treninzi)
